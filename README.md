@@ -1,11 +1,13 @@
 # AI PDF Question Answering (Mini RAG)
 This project demonstrates a simple Retrieval Augmented Generation (RAG) workflow.
 
-## Features
-- Load PDF document
-- Split text into chunks
-- Convert text to embeddings
-- Semantic search to retrieve relevant answers
+## Project Workflow
+1. Load PDF document
+2. Extract text from PDF
+3. Split text into smaller chunks
+4. Convert chunks into vector embeddings
+5. Perform semantic similarity search
+6. Retrieve most relevant answer
 
 ## Tech Stack
 Python
